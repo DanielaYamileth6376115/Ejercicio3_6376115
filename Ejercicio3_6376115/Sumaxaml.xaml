@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio3_6376115.Suma"
+             Title="Promedio de Calificaciones">
+    <VerticalStackLayout Spacing="15" Padding="30">
+        <Label 
+            Text="Calculadora de Promedio"
+            FontSize="Large"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+
+        <Entry x:Name="entry1" Placeholder="Calificación 1" Keyboard="Numeric" />
+        <Entry x:Name="entry2" Placeholder="Calificación 2" Keyboard="Numeric" />
+        <Entry x:Name="entry3" Placeholder="Calificación 3" Keyboard="Numeric" />
+        <Entry x:Name="entry4" Placeholder="Calificación 4" Keyboard="Numeric" />
+        <Entry x:Name="entry5" Placeholder="Calificación 5" Keyboard="Numeric" />
+
+        <Entry x:Name="entryr" Placeholder="Promedio Final" IsReadOnly="True" />
+
+        <Button Text="Calcular Promedio" Clicked="Button_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
